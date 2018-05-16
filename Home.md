@@ -7,4 +7,10 @@ Run nodes for gmm.cpp, kalman.cpp, publisher.cpp, subscriber.cpp
     rosrun GMM pub -vid </location of video/> 
     rosrun GMM sub 
     rosrun GMM kalman
+
 ```
+
+### GMM
+* Separate foreground from background.
+* Using Contour Detection, detects desired object. 
+* Cases are used to 
