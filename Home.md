@@ -6,4 +6,5 @@ Run nodes for gmm.cpp, kalman.cpp, publisher.cpp, subscriber.cpp
     rosrun GMM gmm 
     rosrun GMM pub -vid </location of video/> 
     rosrun GMM sub 
-    rosrun GMM kalman ```
+    rosrun GMM kalman
+```
