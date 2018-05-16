@@ -13,4 +13,7 @@ Run nodes for gmm.cpp, kalman.cpp, publisher.cpp, subscriber.cpp
 ### GMM
 * Separate foreground from background.
 * Using Contour Detection, detects desired object. 
-* Cases are used to 
+* Cases are used to differentiate the different detection tasks into. 
+  * Validation Task
+  * Bucket Task
+  * Flare Task
