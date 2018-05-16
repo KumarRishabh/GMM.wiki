@@ -1,0 +1,1 @@
+In the Integration branch we are trying to integrate an actionlib server onto the GMM node, which can communicate with a MissionPlanner to provide the output of the detected object. 
